@@ -21,11 +21,9 @@ Aqui estão as linguagens que mais utilizo nos meus projetos:
 ---
 
 ### 📈 Minhas Estatísticas
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=luannasoaresbonfim
-&show_icons=true&theme=tokyonight)  
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=luannasoaresbonfim&show_icons=true&theme=tokyonight)  
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=luannasoaresbonfim
-&layout=compact&theme=tokyonight)  
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=luannasoaresbonfim&layout=compact&theme=tokyonight)  
 
 
 ---
