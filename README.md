@@ -6,8 +6,18 @@ Sou uma entusiasta da tecnologia que acredita que o código pode transformar o m
 * **🐾 Apaixonada por Animais:** Acredito que a companhia dos animais torna a vida (e as maratonas de código) muito mais feliz.
 * **📚 Leitora Voraz:** Nas minhas horas vagas, você me encontrará com um livro na mão. Ler é minha forma favorita de viajar sem sair de casa.
 * **🚀 Evolução Constante:** Estou sempre buscando aprender novas ferramentas e aprimorar minha lógica.
+* * **☕ Café & Estudo:** Explorando novas bibliotecas de JavaScript ou aperfeiçoando meus scripts em Python.
 
 ---
+## 🎯 Áreas de Interesse
+
+O que me motiva a estudar e criar projetos todos os dias:
+
+* **🕹️ Desenvolvimento de Jogos:** Fascinada pela lógica por trás das mecânicas de jogo e como criar experiências imersivas para o usuário.
+* **💻 Arquitetura de Sistemas:** Entender como grandes softwares são estruturados para serem escaláveis e seguros.
+* **🐍 Automação com Python:** Criar scripts que facilitam tarefas do dia a dia e manipulação de dados.
+* **🎨 UI/UX Design:** Aprender como criar interfaces que sejam bonitas e, acima de tudo, fáceis de usar (assim como os menus dos meus jogos favoritos!).
+* **🐾 Tecnologia no Bem-Estar Animal:** Tenho muito interesse em como a tecnologia pode ajudar ONGs e abrigos de animais.
 
 ### 🛠️ Tecnologias e Ferramentas
 Aqui estão as linguagens que mais utilizo nos meus projetos:
